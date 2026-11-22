@@ -451,7 +451,7 @@ tests/            bit-exactness, planner, sim determinism and resume, scenes, UR
 
 ## Part of a series
 
-[ARMageddon](https://github.com/nonberw/armageddon) (IK) · [YOINK](https://github.com/nonberw/yoink) (vision pick-and-place) · [COPYCAT](https://github.com/nonberw/copycat) (imitation learning) · [ZOOMIES](https://github.com/nonberw/zoomies) (RL locomotion) · [LISTEN](https://github.com/nonberw/listen) (research) · **SPUD** (big things on small hardware)
+[ARMageddon](https://github.com/nonberw/armageddon) (IK) · [YOINK](https://github.com/nonberw/yoink) (vision pick-and-place) · [COPYCAT](https://github.com/nonberw/copycat) (imitation learning) · [ZOOMIES](https://github.com/nonberw/zoomies) (RL locomotion) · [LISTEN](https://github.com/nonberw/listen) (research) · **SPUD** (big things on small hardware) · [BULLY](https://github.com/nonberw/bully) (finds where SPUD's policies break)
 
 ## FAQ
 
