@@ -4,4 +4,4 @@ checks against a resident run, and the RAM headroom rule of 70% free / 55% total
 by Soup, https://github.com/MakazhanAlpamys/Soup, licensed under the Apache License 2.0
 SPUD's implementation is independent: no Soup source code is included
 
-The bundled policy spud/assets/zoomies_policy.pt comes from https://github.com/nonberw/zoomies (MIT).
+The bundled policy spud/assets/zoomies_policy.pt comes from https://github.com/nonberw/zoomies (MIT)
