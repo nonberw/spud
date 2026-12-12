@@ -9,7 +9,7 @@
 > Tested on a laptop with a 4 GB RTX 3050 Ti. Then on a pretend laptop with 1 GB of VRAM, 4 GB of RAM and 2 CPU cores, because "works on my machine" isn't good enough.
 
 ![one world](assets/world.gif)
-
+     
 *144 trained [Zoomies](https://github.com/nonberw/zoomies) in one MuJoCo world (2,592 degrees of freedom), all driven by one batched policy, simulated faster than real time on a laptop CPU*
 
 ---
